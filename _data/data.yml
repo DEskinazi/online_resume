@@ -44,11 +44,11 @@ sidebar:
 career-profile:
     title: Summary Statement
     summary: |
-      Knowledge Systems and Content Governance leader with 13+ years of experience designing scalable operating models for enterprise knowledge and content operations. I specialize in building governance frameworks, cross-functional processes, and information architectures that improve how organizations create, manage, and trust knowledge, including structuring content to be reliably usable by AI-assisted retrieval systems.
+      Knowledge Systems and Content Governance leader with 13+ years in technical writing and documentation, and recent work building AI-ready knowledge systems for enterprise SaaS and AdTech organizations.
 
-      My work spans content governance, knowledge management, and documentation strategy across enterprise SaaS and AdTech organizations. I partner with Product, Engineering, Design, Security, and business teams to design systems that improve content quality, operational efficiency, and organizational alignment.
+      I design governance frameworks, information architectures, and operating models that turn ad hoc content into structured systems designed for reliable AI retrieval.
 
-      I focus on identifying operational friction and building scalable systems that move organizations from ad hoc content creation to structured, governed knowledge ecosystems ready for AI-assisted use.
+      I partner across Product, Engineering, Design, and Security to drive operational efficiency and measurable content quality at scale.
 
 education:
     title: Education
@@ -72,9 +72,9 @@ experiences:
             *Led a technical writing team and designed knowledge governance systems for Samsung Ads' documentation organization.*
 
             - Designed enterprise knowledge governance frameworks and content operating models that standardize ownership, intake, publication readiness, and lifecycle management across documentation systems.
-            - Identified organizational process gaps and expanded end-user documentation support from 2 to 8 product solutions over approximately 6-8 months (2025).
+            - Scaled end-user documentation support from 2 to 8 product solutions (a 300% increase) in about 6 months without adding headcount, by identifying and closing organizational process gaps.
             - Partnered with Product, Engineering, Design, Security, and IT stakeholders to align documentation processes with product delivery workflows.
-            - Designed a content governance framework for RAG-based knowledge ingestion across business teams: classification rules, lifecycle standards, and quality gates aligned to company style guide and templates. Framework designed and handed off for team rollout.
+            - Designed a content governance framework and rollout playbook for RAG-based knowledge ingestion across business teams: classification rules, lifecycle standards, and quality gates aligned to company style guide and templates, so business teams could self-administer.
             - Redesigned documentation operations by embedding governance checkpoints into Jira workflows and product development processes, reducing reliance on manual coordination and increasing documentation participation earlier in the product lifecycle.
             - Reduced stale content by 22% across a 64,000+ page Confluence footprint.
             - Championed adoption of standardized Product Requirements Documents (PRDs) and expanded documentation engagement into UX design and microcopy reviews.
@@ -220,7 +220,7 @@ skills:
       - name: C++
         level: 35%  
 
-    summary: Additional Tools - Airtable, Amazon Bedrock, Claude​Code, ClickHelp, Cline, Confluence, CSS, Doc360, Docker, Figma, Git, HTML, JavaScript, JIRA, JSON, Linux ​LI, Markdown, OpenAPI, Python, Redocly, Regex, Saba, Skillsoft, SQL, Sublime ​Text, VSCode, Zapier. Whatever you've got!
+    summary: Additional Tools - Airtable, Amazon Bedrock, Claude​Code, ClickHelp, Cline, Confluence, CSS, Doc360, Docker, Figma, Git, HTML, JavaScript, JIRA, JSON, Linux ​LI, Markdown, OpenAPI, Python, Redocly, Regex, Saba, Skillsoft, SQL, Sublime ​Text, VSCode, Zapier.
 
 footer: >
     Designed with <i class="fas fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>
