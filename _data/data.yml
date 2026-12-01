@@ -44,7 +44,7 @@ sidebar:
 career-profile:
     title: Summary Statement
     summary: |
-      Knowledge Systems and Content Governance leader with 13+ years in technical writing and documentation, and recent work building AI-ready knowledge systems for enterprise SaaS and AdTech organizations.
+      Knowledge Systems and Content Governance leader with 13+ years in writing, editing, and technical documentation, and recent work building AI-ready knowledge systems for enterprise SaaS and AdTech organizations.
 
       I design governance frameworks, information architectures, and operating models that turn ad hoc content into structured systems designed for reliable AI retrieval.
 
@@ -86,11 +86,11 @@ experiences:
         company: Treasure Data, Mountain View, CA
         details: |
           
-            - Built and scaled the company’s first developer documentation ecosystem supporting governance, API, SDK, and enterprise customer data platform initiatives.
+            - Project-managed and launched the company’s first developer documentation portal and ecosystem supporting governance, API, SDK, and enterprise customer data platform initiatives.
             - Launched a developer documentation portal that reduced engineering support time and time spent reconciling API contracts between frontend and backend teams, saving an estimated $500K annually.
             - Built a Jira Service Desk for documentation support, critical for coordinating a globally distributed support team, cutting content-update turnaround from weeks to under 36 hours.
             - Partnered across Product, Engineering, UX, Support, and Program Management to align product delivery with scalable knowledge systems.
-            - Developed governance-supporting content frameworks for security, machine learning, and enterprise workflow systems.
+            - Developed governance-supporting content frameworks for access control, security, and enterprise workflow systems.
             - Automated the monthly release-notes process, increasing operational efficiency and enabling stakeholders to focus on innovation and high-value work.
             - Partnered with Product Ops and Technical Program Management, enhancing operational workflows, dismantling silos, and fostering a collaborative environment.
       
@@ -115,7 +115,7 @@ experiences:
         company: Learning & Employee Development - SCC, San Jose, CA
         details: |
           
-            - Led initiatives for new software implementations for a $1 million education fund served by 16,000 employees in 27 user groups.
+            - Project lead for a new software implementation: the tuition reimbursement program's move from a paper process to an automated system, working with IT business analysts and architects. Also writer, trainer, and subject matter expert for the program ($1 million fund, 16,000 employees, 27 user groups).
             - Delivered employee training and managed learning partners.
             - Administered Learning Management System (LMS) platforms (Saba, Skillsoft) for course delivery and training logistics.
 
